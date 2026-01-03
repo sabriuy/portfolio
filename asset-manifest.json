@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.13a464e8.css",
+    "main.js": "/portfolio/static/js/main.9d3cb5f7.js",
+    "static/js/453.b06fd736.chunk.js": "/portfolio/static/js/453.b06fd736.chunk.js",
+    "static/media/fondored.jpg": "/portfolio/static/media/fondored.021a550a8b1ec5245cf5.jpg",
+    "static/media/coderdiploma.png": "/portfolio/static/media/coderdiploma.fb45fddcbb1e144d6efe.png",
+    "static/media/proyecto4.PNG": "/portfolio/static/media/proyecto4.4175f6cd582c4f5d5b7c.PNG",
+    "static/media/calendariofoto3.PNG": "/portfolio/static/media/calendariofoto3.10a4540a0aa573bcc7ad.PNG",
+    "static/media/proyecto2.PNG": "/portfolio/static/media/proyecto2.d89ae875da46c220ffe8.PNG",
+    "static/media/diplomaHtml5.jpg": "/portfolio/static/media/diplomaHtml5.4553b01be0137b32c9ce.jpg",
+    "static/media/diplomaJs.jpeg": "/portfolio/static/media/diplomaJs.3af731ba814564195123.jpeg",
+    "static/media/diplomaCss3.jpeg": "/portfolio/static/media/diplomaCss3.68babd2a728d447e0c63.jpeg",
+    "static/media/proyecto1.PNG": "/portfolio/static/media/proyecto1.5b80ee46264966520e1f.PNG",
+    "static/media/bootstrap-icons.woff?": "/portfolio/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/portfolio/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/foto-perfil.webp": "/portfolio/static/media/foto-perfil.9e69661272700189fa62.webp",
+    "static/media/curriculum.pdf": "/portfolio/static/media/curriculum.71f2e45edf655550a4e9.pdf",
+    "static/media/node-logo.jpg": "/portfolio/static/media/node-logo.ac96a6c9c0e11031fc4b.jpg",
+    "static/media/js-logo.png": "/portfolio/static/media/js-logo.88d97b4a01e0dccd8957.png",
+    "static/media/css-logo.png": "/portfolio/static/media/css-logo.92d635a741d2dc17e84e.png",
+    "index.html": "/portfolio/index.html",
+    "main.13a464e8.css.map": "/portfolio/static/css/main.13a464e8.css.map",
+    "main.9d3cb5f7.js.map": "/portfolio/static/js/main.9d3cb5f7.js.map",
+    "453.b06fd736.chunk.js.map": "/portfolio/static/js/453.b06fd736.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.13a464e8.css",
+    "static/js/main.9d3cb5f7.js"
+  ]
+}
